@@ -4,7 +4,7 @@ from aiogram.filters import Command
 from aiogram.fsm.storage.memory import MemoryStorage
 import asyncio
 
-BOT_TOKEN = "8029845266:AAEHIelsImKOlNnLpDaKxeMKET0YUYsV1V8"
+BOT_TOKEN = "8029845266:AAFJytUbL4ZwZaiuxbk2RsX1tV-vIaPlsv4"
 GROUP_ID = -5020558804  # ID группы, обязательно начинается с -100
 
 bot = Bot(BOT_TOKEN)
